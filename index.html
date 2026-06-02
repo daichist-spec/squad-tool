@@ -846,7 +846,7 @@ function renderTable(){
       <td class="tl fw">${p.name}</td>
       <td class="tc">${posBadgeHTML(p.pos)}</td>
       <td class="tc">${p.age}</td><td class="tc">${p.dob}</td>
-      <td class="tl">${p.nat}</td><td class="tl" style="color:#888">${p.nat2}</td>
+      <td class="tc">${p.nat}</td><td class="tc" style="color:#888">${p.nat2}</td>
       <td class="tc">${p.height}</td><td class="tc">${p.foot}</td><td class="tc">${p.joined}</td>
       <td class="tr fw cell-mv">${mvFmt}</td>
       <td class="tc fw cell-lg">${p.lg_mp}</td><td class="tc cell-lg">${p.lg_gs}</td>
@@ -890,8 +890,8 @@ async function downloadExcel(){
       {h:'Pos',         k:'pos',    w:8,  a:'center'},
       {h:'年齢',        k:'age',    w:5,  a:'center'},
       {h:'生年月日',    k:'dob',    w:12, a:'center'},
-      {h:'国籍',        k:'nat',    w:10, a:'left'},
-      {h:'国籍2',       k:'nat2',   w:8,  a:'left'},
+      {h:'国籍',        k:'nat',    w:10, a:'center'},
+      {h:'国籍2',       k:'nat2',   w:8,  a:'center'},
       {h:'身長(cm)',    k:'height', w:8,  a:'center'},
       {h:'利き足',      k:'foot',   w:7,  a:'center'},
       {h:'加入日',      k:'joined', w:12, a:'center'},
